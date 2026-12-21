@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WeCar — Covoiturage étudiant (SAÉ 301/303) — Alexandre Barniaudy</title>
+  <meta name="description" content="WeCar — Covoiturage étudiant (SAÉ 301/303) — UX/UI · Développement web, projet d&#x27;Alexandre Barniaudy, étudiant BUT MMI.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23231F20'/%3E%3Ctext x='16' y='24' font-family='Impact' font-size='20' text-anchor='middle' fill='%23FFF09C'%3EAB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="tag" href="#main" style="position:absolute;left:-999px;top:0" onfocus="this.style.left='0'" onblur="this.style.left='-999px'">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="../index.html" aria-label="Accueil — Portfolio d'Alexandre Barniaudy">
+        <span class="logo" aria-hidden="true"><span>A</span><span>B</span></span>
+        Portfolio
+      </a>
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+<li><a href="../index.html">Accueil</a></li>
+<li><a href="../a-propos.html">À propos</a></li>
+<li><a href="../realisations.html" aria-current="page">Réalisations</a></li>
+<li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-menu" id="mobile-menu" aria-label="Menu mobile" aria-hidden="true">
+    <button class="menu-close" type="button" aria-label="Fermer le menu"></button>
+    <p class="name-block"><span>Alexandre</span><span>Barniaudy</span></p>
+    <ul>
+<li><a class="btn btn--block" href="../index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg>Accueil</a></li>
+<li><a class="btn btn--block" href="../a-propos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>À propos</a></li>
+<li><a class="btn btn--block" href="../realisations.html" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="3" y="4" width="18" height="16"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg>Réalisations</a></li>
+<li><a class="btn btn--block" href="../contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14"/><path d="m3 6 9 7 9-7"/></svg>Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main">
+    <section class="container">
+      <div class="project-head">
+        <div>
+          <h1 class="page-title page-title--long">WeCar — Covoiturage étudiant (SAÉ 301/303)</h1>
+          <div class="project-meta">
+            <span class="tag">UX/UI · Développement web</span>
+            <span class="tag">Projet de groupe · 5 étudiants</span>
+          </div>
+          <div class="btn-row"><a class="btn btn--dark" href="https://www.figma.com/proto/upl0T2fgu9cyXpVhw9ADz1/SAE-301-303?node-id=99-934&scaling=scale-down&content-scaling=fixed" target="_blank" rel="noopener">Voir le prototype Figma <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4v16l14-8z"/></svg></a></div>
+        </div>
+        <div class="card"><span class="tag">WeCar site web</span><span class="card__media" data-media><img src="../images/projets/sae-wecar-cover.jpg" alt="WeCar — Covoiturage étudiant (SAÉ 301/303)"></span></div>
+      </div>
+
+      
+
+      <div class="project-body">
+        <p>WeCar est un portail de covoiturage pour les étudiants de l&#x27;IUT d&#x27;Arles, conçu en équipe de cinq dans le cadre de la SAÉ 301/303 : on peut chercher un trajet autour d&#x27;Arles, proposer le sien (ponctuel ou régulier), contacter le conducteur et gérer ses annonces.</p>
+<p>Nous avons d&#x27;abord réalisé la maquette haute fidélité sur Figma, en mobile d&#x27;abord puis en version ordinateur, avec le kit UI Bootstrap et la grille de 12 colonnes. Nous l&#x27;avons ensuite intégrée en PHP avec Bootstrap 5, une base de données MySQL et une carte interactive des trajets.</p>
+        <p class="credits">Équipe : Alexandre Barniaudy, Romain Castro, Jamil Chabane, Maréchal et Morigny-Soldevila</p>
+        <ul class="chips" aria-label="Outils et compétences"><li>Figma</li><li>Kit UI Bootstrap</li><li>Bootstrap 5</li><li>PHP / PDO</li><li>MySQL</li><li>JavaScript</li><li>Leaflet</li></ul>
+      </div>
+      <div class="itecom-body"><div class="reveal"><h2>Réalisation de A à Z</h2><ol class="timeline"><li><span class="when">Étape 1</span><h3>Wireframes &amp; organisation</h3><p>Esquisses papier des écrans principaux (accueil et recherche, résultats, fiche trajet avec la carte, connexion et inscription, publier un trajet, mes annonces, profil) pour valider le parcours avant Figma.</p></li>
+<li><span class="when">Étape 2</span><h3>Charte &amp; composants — Figma</h3><p>Création des styles de couleurs et de textes, du logo et des composants à partir du kit UI Bootstrap (boutons, champs, cartes, navbar, footer, menu mobile).</p></li>
+<li><span class="when">Étape 3</span><h3>Maquette mobile puis ordinateur</h3><p>Maquettage en mobile d&#x27;abord, puis déclinaison de chaque écran en grand format sur la grille Bootstrap de 12 colonnes (gouttière de 24 px).</p></li>
+<li><span class="when">Étape 4</span><h3>Intégration — Bootstrap 5 &amp; PHP</h3><p>Intégration de la maquette page par page : navbar et menu offcanvas, formulaires, cartes, accordéons pour la FAQ, fenêtres modales et pagination, en PHP avec des requêtes préparées (PDO) sur une base MySQL.</p></li>
+<li><span class="when">Étape 5</span><h3>Carte des trajets — JavaScript</h3><p>Affichage de tous les trajets sur une carte Leaflet avec un rayon de recherche autour d&#x27;Arles ; le trajet survolé dans la liste se met en gras sur la carte.</p></li>
+<li><span class="when">Étape 6</span><h3>Rendus &amp; finitions</h3><p>Cinq rendus d&#x27;avancement avec les retours du professeur, puis tests et finitions avant la soutenance.</p></li></ol></div><div class="reveal"><h2>Le projet en bref</h2><blockquote class="insta-caption"><p class="insta-account">WeCar</p><p>Public : les étudiants de l&#x27;IUT d&#x27;Arles (MMI et Info).<br><br>Pages : accueil, recherche, résultats avec carte, fiche trajet, connexion, inscription, confirmation, profil, création de trajet, mes annonces, assistance, FAQ, newsletter et charte de confidentialité.<br><br>Charte : vert #28A745, gris clair #F1F1F1 et noir #00000E, logo voiture blanc sur fond vert.</p></blockquote></div></div>
+
+      <div class="grid-projects shots-grid shots-grid--one" id="galerie"><a class="card card--small card--shot reveal" href="../images/projets/sae-wecar-mobile.jpg" target="_blank" rel="noopener"><span class="tag">Maquette mobile — 14 écrans</span><span class="card__media" data-media><img src="../images/projets/sae-wecar-mobile.jpg" alt="Maquette mobile — 14 écrans" loading="lazy"></span></a><a class="card card--small card--shot reveal" href="../images/projets/sae-wecar-ordi.jpg" target="_blank" rel="noopener"><span class="tag">Maquette ordinateur</span><span class="card__media" data-media><img src="../images/projets/sae-wecar-ordi.jpg" alt="Maquette ordinateur" loading="lazy"></span></a></div>
+
+      <nav class="project-nav" aria-label="Autres projets">
+        <a class="btn" href="maquette-portfolio.html">← Maquette portfolio</a>
+        <a class="btn btn--dark" href="../realisations-academiques.html">Tous les projets</a>
+        <a class="btn" href="publicite.html">Publicité →</a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <button class="back-link" type="button" data-back="../index.html">&lt; retour</button>
+        <a class="footer-contact" href="../contact.html">Contact</a>
+        <span></span>
+      </div>
+      <small>© <span data-year>2026</span> Alexandre Barniaudy — BUT MMI Arles</small>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
